@@ -6,7 +6,7 @@ simplify the use of synchronous events within Moodle. It provides a single-sign-
 with easy creation and management of GoToWebinar meetings.
 
 # Installation
-=========================================
+
 Create a directory called "gotowebinar" in your "mod" directory and copy all the files for this module into the "gotowebinar"
 directory.  Log in to your Moodle site as an administrator and click on the "notifications" link in the Adminsitration block and
 ensure all tables were setup correctly.
