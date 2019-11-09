@@ -16,8 +16,8 @@ administrator block click on Modules -> Activities -> GoToWebinar and you should
 Be sure to test your connection. 
 
 Once that is complete you can begin to create and administer meetings.
-a[a](https://www.paypal.me/alokrai?locale.x=en_GB)
-![Donate with PayPal](https://raw.githubusercontent.com/stefan-niedermann/paypal-donate-button/master/paypal-donate-button.png)(https://www.paypal.me/alokrai?locale.x=en_GB)
+
+[![Donate with PayPal](https://raw.githubusercontent.com/stefan-niedermann/paypal-donate-button/master/paypal-donate-button.png)](https://www.paypal.me/alokrai?locale.x=en_GB)
 
 
 
